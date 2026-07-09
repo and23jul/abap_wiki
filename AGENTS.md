@@ -1,4 +1,4 @@
-# AGENTS.md - abap_wiki operating contract
+# AGENTS.md - abap_wiki operating contract 
 
 Authoritative document for every agent action in this repository.
 Loaded automatically by Codex and compatible agents. The detail lives in `core/docs/`
